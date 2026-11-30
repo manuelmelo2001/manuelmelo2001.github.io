@@ -72,18 +72,21 @@ function setLang(lang) {
     if (text) el.textContent = text;
   });
   document.documentElement.lang = lang;
+  document.title = lang === "en"
+    ? "Manuel Melo · Biomedical Engineer · Regulatory Affairs"
+    : "Manuel Melo · Ingeniero Biomédico · Asuntos Regulatorios";
   document.querySelectorAll("[data-lang]").forEach((s) =>
     s.classList.toggle("active", s.dataset.lang === lang)
   );
-  localStorage.setItem("lang", lang);
 }
 
-const saved = localStorage.getItem("lang") ||
-  (navigator.language.startsWith("es") ? "es" : "en");
+const saved = localStorage.getItem("langChoice") || "en";
 setLang(saved);
 
 document.getElementById("langToggle").addEventListener("click", () => {
-  setLang(document.documentElement.lang === "es" ? "en" : "es");
+  const next = document.documentElement.lang === "es" ? "en" : "es";
+  setLang(next);
+  localStorage.setItem("langChoice", next);
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
