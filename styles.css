@@ -143,13 +143,6 @@ h1 { font: 700 clamp(3rem, 7.5vw, 5.2rem)/.98 var(--display); letter-spacing: -.
 .project-links { margin-top: auto; padding-top: 14px; display: flex; flex-wrap: wrap; gap: 8px 22px; border-top: 1px solid var(--line); }
 .link { font-weight: 600; color: var(--accent-text); }
 .link:hover { text-decoration: underline; text-underline-offset: 4px; }
-.project-small { display: grid; grid-template-columns: 1.4fr 1fr; align-items: center; }
-.flow { width: 100%; max-width: 340px; padding: 0 28px 0 0; justify-self: center; }
-.flow text { font: 500 12px var(--font); fill: var(--soft); text-anchor: middle; }
-.f-node rect { fill: var(--surface); stroke: var(--line-strong); }
-.f-accent rect { fill: var(--accent-soft); stroke: var(--accent); }
-.f-accent text { fill: var(--accent-text); }
-.f-link { fill: none; stroke: var(--accent); stroke-width: 1.5; }
 
 /* Contacto */
 .contact { padding: clamp(72px, 10vw, 120px) 0; border-top: 1px solid var(--line); }
@@ -173,9 +166,8 @@ h1 { font: 700 clamp(3rem, 7.5vw, 5.2rem)/.98 var(--display); letter-spacing: -.
   .hero-visual { order: -1; justify-self: start; width: 150px; aspect-ratio: 1; }
   #helix { display: none; }
   .portrait { width: 100%; border-width: 0; }
-  .project-main, .project-small { grid-template-columns: 1fr; }
+  .project-main { grid-template-columns: 1fr; }
   .project-shot { border-right: 0; border-bottom: 1px solid var(--line); }
-  .flow { display: none; }
   .job { grid-template-columns: 1fr; gap: 8px; }
   .job-when { flex-direction: row; align-items: center; }
 }
