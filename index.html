@@ -6,7 +6,7 @@
   <title>Manuel Melo · Biomedical Engineer</title>
   <meta name="description" content="Manuel Melo, Biomedical Engineer in Bogotá. Regulatory affairs for medical devices, clinical engineering and automation, moving toward content assurance in Life Sciences." />
   <meta name="author" content="Manuel Guillermo Melo Murillo" />
-  <meta name="theme-color" content="#F7F7F4" />
+  <meta name="theme-color" content="#0B1220" />
   <link rel="canonical" href="https://manuelmelo2001.github.io/" />
 
   <meta property="og:type" content="profile" />
@@ -23,15 +23,15 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 
-  <!-- Tema e indicador de JS antes de pintar (claro por defecto) -->
+  <!-- Tema (oscuro por defecto) e indicador de JS, antes de pintar -->
   <script>
     (function () {
       var d = document.documentElement;
       d.classList.add("js");
-      try { if (localStorage.getItem("themeChoice") === "dark") d.dataset.theme = "dark"; } catch (e) {}
+      try { if (localStorage.getItem("themeChoice") === "light") d.dataset.theme = "light"; } catch (e) {}
     })();
   </script>
 
@@ -41,6 +41,7 @@
     "@type": "Person",
     "name": "Manuel Guillermo Melo Murillo",
     "jobTitle": "Biomedical Engineer",
+    "image": "https://manuelmelo2001.github.io/assets/manuel-melo.jpg",
     "url": "https://manuelmelo2001.github.io/",
     "address": { "@type": "PostalAddress", "addressLocality": "Bogotá", "addressCountry": "CO" },
     "alumniOf": "Universidad Manuela Beltrán",
@@ -54,118 +55,164 @@
 <body>
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
 
-  <header class="top">
-    <div class="page top-inner">
-      <a href="#main" class="wordmark">Manuel Melo</a>
-      <nav class="top-nav" aria-label="Sections">
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Manuel Melo">MM<span>.</span></a>
+      <nav class="nav-links" aria-label="Sections">
         <a href="#experience" data-i18n="nav.experience">Experience</a>
         <a href="#projects" data-i18n="nav.projects">Projects</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
-      <div class="top-tools">
-        <button class="tool" id="langToggle" type="button" aria-label="Cambiar idioma a español" data-i18n-aria="a11y.lang">
-          <span data-lang="en">EN</span><span aria-hidden="true">/</span><span data-lang="es">ES</span>
+      <div class="nav-tools">
+        <button class="tool-btn" id="langToggle" type="button" aria-label="Cambiar idioma a español" data-i18n-aria="a11y.lang">
+          <span data-lang="en">EN</span><span class="sep" aria-hidden="true">/</span><span data-lang="es">ES</span>
         </button>
-        <button class="tool" id="themeToggle" type="button" aria-label="Switch to dark mode">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+        <button class="tool-btn icon-btn" id="themeToggle" type="button" aria-label="Switch to light mode">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
         </button>
       </div>
     </div>
   </header>
 
-  <main id="main" class="page">
+  <main id="main">
     <!-- 1. Presentación -->
-    <section class="intro">
-      <h1 class="fade">Manuel Melo</h1>
-      <p class="role fade" data-i18n="intro.role">Biomedical Engineer</p>
-      <p class="intro-text fade" data-i18n="intro.text">I work in regulatory affairs for medical devices, with a background in clinical engineering. I like building small tools that make technical work clearer, and I'm moving toward content assurance in Life Sciences.</p>
-      <p class="intro-links fade">
-        <a href="https://www.linkedin.com/in/manuel-guillermo-melo-murillo-b455b0165/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
-        <a href="cv.pdf" download="Manuel-Melo-CV.pdf"><span data-i18n="intro.cv">Download CV</span> <span aria-hidden="true">↓</span></a>
-      </p>
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal" data-i18n="hero.eyebrow">Biomedical Engineering · Life Sciences</p>
+          <h1 class="reveal">Manuel Melo</h1>
+          <p class="hero-role reveal" data-i18n="hero.role">Biomedical Engineer</p>
+          <p class="hero-text reveal" data-i18n="hero.text">I work in regulatory affairs for medical devices, with a background in clinical engineering. I like building small tools that make technical work clearer, and I'm moving toward content assurance in Life Sciences.</p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="https://www.linkedin.com/in/manuel-guillermo-melo-murillo-b455b0165/" target="_blank" rel="noopener">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+              LinkedIn
+            </a>
+            <a class="btn btn-ghost" href="cv.pdf" download="Manuel-Melo-CV.pdf">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+              <span data-i18n="hero.cv">Download CV</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <svg id="helix" viewBox="0 0 320 420" aria-hidden="true"></svg>
+          <img class="portrait" src="assets/manuel-melo.jpg" width="400" height="400" alt="Portrait of Manuel Melo" data-i18n-alt="hero.photoAlt" fetchpriority="high" />
+        </div>
+      </div>
     </section>
 
     <!-- 2. Experiencia -->
-    <section class="block" id="experience" aria-labelledby="experience-title">
-      <h2 class="label" id="experience-title" data-i18n="exp.title">Experience</h2>
-      <ol class="entries">
-        <!-- Nuevo cargo (pendiente): descomentar cuando la fecha de inicio esté confirmada
-             y tengas autorización para publicarlo, y añadir las claves exp.j0.* en script.js.
-        <li class="entry reveal">
-          <p class="when" data-i18n="exp.j0.when">2026 — Present</p>
-          <div>
-            <h3>Company <span class="role-name" data-i18n="exp.j0.role">Content Assurance Partner</span></h3>
-            <p data-i18n="exp.j0.text">…</p>
-          </div>
-        </li>
-        -->
-        <li class="entry reveal">
-          <p class="when" data-i18n="exp.j1.when">Sep 2026 — Present</p>
-          <div>
-            <h3>Tree Global Trading <span class="role-name" data-i18n="exp.j1.role">Regulatory Affairs Analyst</span></h3>
-            <p data-i18n="exp.j1.text">Registrations, renewals and modifications of medical devices before INVIMA under Decree 4725 of 2005. I review technical dossiers, support technovigilance and work with foreign manufacturers in English.</p>
-          </div>
-        </li>
-        <li class="entry reveal">
-          <p class="when" data-i18n="exp.j2.when">Nov 2024 — May 2025</p>
-          <div>
-            <h3>Virrey Solís IPS <span class="role-name" data-i18n="exp.j2.role">Biomedical Engineering Assistant</span></h3>
-            <p data-i18n="exp.j2.text">Technical and regulatory documentation for accreditation, and traceability and inventory of biomedical equipment across several healthcare sites in Bogotá.</p>
-          </div>
-        </li>
-        <li class="entry reveal">
-          <p class="when" data-i18n="exp.j3.when">Mar — Sep 2024</p>
-          <div>
-            <h3>Virrey Solís IPS <span class="role-name" data-i18n="exp.j3.role">Biomedical Engineering Intern</span></h3>
-            <p data-i18n="exp.j3.text">Follow-up of preventive maintenance and calibration schedules, equipment renewal and accreditation records.</p>
-          </div>
-        </li>
-      </ol>
-      <p class="education reveal" data-i18n="exp.edu">B.Sc. Biomedical Engineering, Universidad Manuela Beltrán.</p>
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="experience-title" data-i18n="exp.title">Experience</h2>
+        <ol class="jobs">
+          <!-- Nuevo cargo (pendiente): descomentar cuando la fecha de inicio esté confirmada
+               y tengas autorización para publicarlo; añadir las claves exp.j0.* en script.js.
+          <li class="job reveal">
+            <p class="job-when" data-i18n="exp.j0.when">2026 — Present</p>
+            <div>
+              <h3>Company</h3>
+              <p class="job-role" data-i18n="exp.j0.role">Content Assurance Partner</p>
+              <p class="job-text" data-i18n="exp.j0.text">…</p>
+            </div>
+          </li>
+          -->
+          <li class="job reveal">
+            <p class="job-when"><span class="now" data-i18n="exp.now">Now</span><span data-i18n="exp.j1.when">Sep 2026 — Present</span></p>
+            <div>
+              <h3>Tree Global Trading</h3>
+              <p class="job-role" data-i18n="exp.j1.role">Regulatory Affairs Analyst</p>
+              <p class="job-text" data-i18n="exp.j1.text">Registrations, renewals and modifications of medical devices before INVIMA under Decree 4725 of 2005. I review technical dossiers, support technovigilance and work with foreign manufacturers in English.</p>
+            </div>
+          </li>
+          <li class="job reveal">
+            <p class="job-when" data-i18n="exp.j2.when">Nov 2024 — May 2025</p>
+            <div>
+              <h3>Virrey Solís IPS</h3>
+              <p class="job-role" data-i18n="exp.j2.role">Biomedical Engineering Assistant</p>
+              <p class="job-text" data-i18n="exp.j2.text">Technical and regulatory documentation for accreditation, and traceability and inventory of biomedical equipment across several healthcare sites in Bogotá.</p>
+            </div>
+          </li>
+          <li class="job reveal">
+            <p class="job-when" data-i18n="exp.j3.when">Mar — Sep 2024</p>
+            <div>
+              <h3>Virrey Solís IPS</h3>
+              <p class="job-role" data-i18n="exp.j3.role">Biomedical Engineering Intern</p>
+              <p class="job-text" data-i18n="exp.j3.text">Follow-up of preventive maintenance and calibration schedules, equipment renewal and accreditation records.</p>
+            </div>
+          </li>
+        </ol>
+        <p class="education reveal" data-i18n="exp.edu">B.Sc. Biomedical Engineering · Universidad Manuela Beltrán</p>
+      </div>
     </section>
 
     <!-- 3. Proyectos
-         Para agregar uno: copia un <article class="project">, cambia sus textos
-         y añade las traducciones de sus claves en script.js. -->
-    <section class="block" id="projects" aria-labelledby="projects-title">
-      <h2 class="label" id="projects-title" data-i18n="proj.title">Projects</h2>
-      <div class="entries">
-        <article class="project reveal">
-          <a class="shot" href="https://manuelmelo2001.github.io/medical-device-classifier/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+         Para agregar uno: copia un <article class="project"> y añade sus claves en script.js. -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="projects-title" data-i18n="proj.title">Projects</h2>
+
+        <article class="project project-main reveal">
+          <a class="project-shot" href="https://manuelmelo2001.github.io/medical-device-classifier/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
             <img src="assets/classifier.png" width="1680" height="1050" loading="lazy" decoding="async"
                  alt="Medical Device Classifier showing a Class III result, the decisive rule and its rationale" data-i18n-alt="proj.p1.alt" />
           </a>
-          <h3 data-i18n="proj.p1.title">Medical Device Classifier</h3>
-          <p data-i18n="proj.p1.text">A bilingual web app that walks through the 18 rules of Decree 4725 of 2005 and returns the risk class of a medical device, the decisive rule and a plain-language rationale. Checked against 121 real-world device examples.</p>
-          <p class="meta">HTML · CSS · JavaScript</p>
-          <p class="links">
-            <a href="https://manuelmelo2001.github.io/medical-device-classifier/" target="_blank" rel="noopener"><span data-i18n="proj.open">Open app</span> <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/manuelmelo2001/medical-device-classifier" target="_blank" rel="noopener"><span data-i18n="proj.code">Code</span> <span aria-hidden="true">↗</span></a>
-            <a href="https://manuelmelo2001.github.io/medical-device-classifier/tests/run.html" target="_blank" rel="noopener"><span data-i18n="proj.tests">Tests</span> <span aria-hidden="true">↗</span></a>
-          </p>
+          <div class="project-body">
+            <p class="project-kicker" data-i18n="proj.p1.kicker">Regulatory technology · Live</p>
+            <h3 data-i18n="proj.p1.title">Medical Device Classifier</h3>
+            <p data-i18n="proj.p1.text">A bilingual web app that walks through the 18 rules of Decree 4725 of 2005 and returns the risk class of a medical device, the decisive rule and a plain-language rationale. Checked against 121 real-world device examples.</p>
+            <p class="project-stack">HTML · CSS · JavaScript</p>
+            <p class="project-links">
+              <a class="link" href="https://manuelmelo2001.github.io/medical-device-classifier/" target="_blank" rel="noopener"><span data-i18n="proj.open">Open app</span> <span aria-hidden="true">↗</span></a>
+              <a class="link" href="https://github.com/manuelmelo2001/medical-device-classifier" target="_blank" rel="noopener"><span data-i18n="proj.code">Code</span> <span aria-hidden="true">↗</span></a>
+              <a class="link" href="https://manuelmelo2001.github.io/medical-device-classifier/tests/run.html" target="_blank" rel="noopener"><span data-i18n="proj.tests">Tests</span> <span aria-hidden="true">↗</span></a>
+            </p>
+          </div>
         </article>
 
-        <article class="project reveal">
-          <h3 data-i18n="proj.p2.title">Maintenance and calibration alerts</h3>
-          <p data-i18n="proj.p2.text">During my internship at Virrey Solís IPS I built a Google Sheets and Apps Script system that tracks maintenance and calibration dates for biomedical equipment and sends automatic reminders before they are due.</p>
-          <p class="meta"><span>Google Sheets · Apps Script</span> · <span data-i18n="proj.p2.note">Internal tool, not public</span></p>
+        <article class="project project-small reveal">
+          <div class="project-body">
+            <p class="project-kicker" data-i18n="proj.p2.kicker">Clinical engineering · Internal tool</p>
+            <h3 data-i18n="proj.p2.title">Maintenance and calibration alerts</h3>
+            <p data-i18n="proj.p2.text">During my internship at Virrey Solís IPS I built a Google Sheets and Apps Script system that tracks maintenance and calibration dates for biomedical equipment and sends automatic reminders before they are due.</p>
+            <p class="project-stack"><span>Google Sheets · Apps Script</span> · <span data-i18n="proj.p2.note">not public</span></p>
+          </div>
+          <svg class="flow" viewBox="0 0 360 120" aria-hidden="true">
+            <g class="f-node"><rect x="4" y="38" width="92" height="44" rx="10"/><text x="50" y="65">Sheets</text></g>
+            <g class="f-node f-accent"><rect x="134" y="38" width="92" height="44" rx="10"/><text x="180" y="65">Apps Script</text></g>
+            <g class="f-node"><rect x="264" y="38" width="92" height="44" rx="10"/><text x="310" y="65" data-i18n="proj.p2.n">Reminder</text></g>
+            <path class="f-link" d="M96 60h38M226 60h38"/>
+          </svg>
         </article>
       </div>
     </section>
 
     <!-- 4. Contacto -->
-    <section class="block" id="contact" aria-labelledby="contact-title">
-      <h2 class="label" id="contact-title" data-i18n="contact.title">Contact</h2>
-      <ul class="contact reveal">
-        <li><a href="https://www.linkedin.com/in/manuel-guillermo-melo-murillo-b455b0165/" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v">manuel-guillermo-melo-murillo</span></a></li>
-        <li><a href="https://github.com/manuelmelo2001" target="_blank" rel="noopener"><span class="k">GitHub</span><span class="v">manuelmelo2001</span></a></li>
-        <li><a href="mailto:juniormelomurillo@gmail.com"><span class="k" data-i18n="contact.email">Email</span><span class="v">juniormelomurillo@gmail.com</span></a></li>
-      </ul>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 class="contact-title reveal" id="contact-title" data-i18n="contact.title">Let's connect.</h2>
+        <div class="contact-links reveal">
+          <a class="contact-link" href="https://www.linkedin.com/in/manuel-guillermo-melo-murillo-b455b0165/" target="_blank" rel="noopener">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+            <span><strong>LinkedIn</strong><small>manuel-guillermo-melo-murillo</small></span>
+          </a>
+          <a class="contact-link" href="https://github.com/manuelmelo2001" target="_blank" rel="noopener">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.8-2.3c2.8-.3 5.8-1.4 5.8-6.2a4.8 4.8 0 0 0-1.3-3.3 4.5 4.5 0 0 0-.1-3.3s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 2.1 5.6 2.4 5.6 2.4a4.5 4.5 0 0 0-.1 3.3A4.8 4.8 0 0 0 4.2 9c0 4.8 3 5.9 5.8 6.2a3 3 0 0 0-.8 2.3V21"/></svg>
+            <span><strong>GitHub</strong><small>manuelmelo2001</small></span>
+          </a>
+          <a class="contact-link" href="mailto:juniormelomurillo@gmail.com">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <span><strong data-i18n="contact.email">Email</strong><small>juniormelomurillo@gmail.com</small></span>
+          </a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="page foot">
-    <span>© <span id="year">2026</span> Manuel Guillermo Melo Murillo · Bogotá</span>
+  <footer class="footer">
+    <div class="container">© <span id="year">2026</span> Manuel Guillermo Melo Murillo · Bogotá, Colombia</div>
   </footer>
 
   <script src="script.js"></script>

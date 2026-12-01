@@ -4,12 +4,12 @@ Personal page of Manuel Melo, Biomedical Engineer: experience, projects and cont
 
 **Live:** https://manuelmelo2001.github.io
 
-Static site for GitHub Pages: HTML, CSS and vanilla JavaScript, no build step. Fonts: Instrument Serif and Inter (Google Fonts).
+Static site for GitHub Pages: HTML, CSS and vanilla JavaScript, no build step. Fonts: Space Grotesk and Inter (Google Fonts).
 
 ## Features
 
 - English by default, Spanish toggle (EN / ES), saved in the browser.
-- Warm light theme by default, optional dark theme, saved and shared with the [Medical Device Classifier](https://manuelmelo2001.github.io/medical-device-classifier/).
+- Dark theme by default, optional light theme, saved and shared with the [Medical Device Classifier](https://manuelmelo2001.github.io/medical-device-classifier/).
 - Responsive, subtle fade-in animations, `prefers-reduced-motion` support, skip link and visible focus states.
 - Open Graph image for LinkedIn, canonical URL and JSON-LD.
 
@@ -18,9 +18,9 @@ Static site for GitHub Pages: HTML, CSS and vanilla JavaScript, no build step. F
 | File | Purpose |
 | --- | --- |
 | `index.html` | Content in English; translatable elements carry a `data-i18n` key. |
-| `script.js` | Spanish texts (`ES` object), language and theme toggles, header and scroll animations. |
+| `script.js` | Spanish texts (`ES` object), language and theme toggles, scroll animations and the helix behind the portrait. |
 | `styles.css` | Colour tokens at the top (light and dark), then one block per section. |
-| `assets/` | Project screenshots. |
+| `assets/` | Portrait and project screenshots. |
 | `og-image.png`, `favicon.svg`, `apple-touch-icon.png` | Sharing image and icons. |
 | `cv.pdf` | Downloadable CV. |
 
