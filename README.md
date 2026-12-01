@@ -1,35 +1,31 @@
 # Manuel Melo · Portfolio
 
-Biomedical Engineer · Regulatory Affairs · Content Assurance · Digital Innovation.
-*Where science, quality and technology meet.*
+Personal page of Manuel Melo, Biomedical Engineer: experience, projects and contact.
 
 **Live:** https://manuelmelo2001.github.io
 
-Static site for GitHub Pages: HTML, CSS and vanilla JavaScript, no build step and no dependencies (only Google Fonts).
+Static site for GitHub Pages: HTML, CSS and vanilla JavaScript, no build step. Fonts: Instrument Serif and Inter (Google Fonts).
 
 ## Features
 
-- English by default, Spanish toggle (EN / ES); the choice is saved in the browser.
-- Dark mode by default, light mode toggle; the choice is saved and shared with the [Medical Device Classifier](https://manuelmelo2001.github.io/medical-device-classifier/).
-- Responsive layout with a mobile menu, subtle reveal animations (Intersection Observer) and `prefers-reduced-motion` support.
-- Semantic HTML, skip link, visible focus states and WCAG AA colour contrast in both themes.
-- SEO and sharing: meta description, canonical URL, Open Graph image for LinkedIn and JSON-LD (`Person`).
+- English by default, Spanish toggle (EN / ES), saved in the browser.
+- Warm light theme by default, optional dark theme, saved and shared with the [Medical Device Classifier](https://manuelmelo2001.github.io/medical-device-classifier/).
+- Responsive, subtle fade-in animations, `prefers-reduced-motion` support, skip link and visible focus states.
+- Open Graph image for LinkedIn, canonical URL and JSON-LD.
 
 ## Files
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Content in English. Each translatable element has a `data-i18n` key. |
-| `script.js` | Spanish translations (`ES` object), language and theme toggles, mobile menu, animations and the animated helix in the hero. |
-| `styles.css` | Design tokens for both themes at the top, then one block per section. |
-| `favicon.svg`, `apple-touch-icon.png` | Site icons. |
-| `og-image.png` | 1200×627 preview image for LinkedIn. |
-| `assets/` | Project images (real screenshots). |
+| `index.html` | Content in English; translatable elements carry a `data-i18n` key. |
+| `script.js` | Spanish texts (`ES` object), language and theme toggles, header and scroll animations. |
+| `styles.css` | Colour tokens at the top (light and dark), then one block per section. |
+| `assets/` | Project screenshots. |
+| `og-image.png`, `favicon.svg`, `apple-touch-icon.png` | Sharing image and icons. |
 | `cv.pdf` | Downloadable CV. |
 
 ## How to update
 
-- **Change a text:** edit it in `index.html` (English) and the same key in the `ES` object in `script.js` (Spanish).
-- **Add a project:** copy an `<article class="case">` block in the Projects section, change its texts and keys, and add the Spanish keys to `script.js`. Use the `badge-concept` badge and the `case-concept` class for projects that are not implemented yet.
-- **Add the Content Assurance Partner role:** the Experience section has a commented-out entry ready. Uncomment it once the start date is confirmed and you are cleared to publish it, then add its `job.j0.*` keys to `script.js`.
-- **Colours:** change the tokens at the top of `styles.css`.
+- **Change a text:** edit it in `index.html` and the same key in `ES` inside `script.js`.
+- **Add a project:** copy an `<article class="project">` block and add its Spanish keys to `script.js`.
+- **Add the Content Assurance Partner role:** a commented-out entry is ready at the top of the Experience list. Uncomment it once the start date is confirmed and you are cleared to publish it, then add its `exp.j0.*` keys to `script.js`.
