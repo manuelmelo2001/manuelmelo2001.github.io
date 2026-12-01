@@ -25,7 +25,7 @@ const ES = {
   "exp.j2.text": "Documentación técnica y regulatoria para acreditación, y trazabilidad e inventario de equipos biomédicos en varias sedes de Bogotá.",
   "exp.j3.when": "Mar — Sep 2024",
   "exp.j3.role": "Practicante de Ingeniería Biomédica",
-  "exp.j3.text": "Seguimiento de cronogramas de mantenimiento preventivo y calibración, reposición de equipos y registros de acreditación.",
+  "exp.j3.text": "Seguimiento de cronogramas de mantenimiento y calibración. Con otro practicante, desarrollé e implementé recordatorios automáticos para la recalificación de autoclaves y el control de calidad de equipos de rayos X en todas las sedes.",
   "exp.edu": "Ingeniería Biomédica · Universidad Manuela Beltrán",
 
   "proj.title": "Proyectos",
@@ -36,9 +36,9 @@ const ES = {
   "proj.p1.title": "Clasificador de dispositivos médicos",
   "proj.p1.text": "Una app web bilingüe que recorre las 18 reglas del Decreto 4725 de 2005 y entrega la clase de riesgo de un dispositivo médico, la regla determinante y una justificación en lenguaje claro. Verificada con 121 ejemplos de dispositivos reales.",
   "proj.p1.alt": "Clasificador de dispositivos médicos mostrando un resultado de Clase III, la regla determinante y su justificación",
-  "proj.p2.kicker": "Ingeniería clínica · Automatización",
+  "proj.p2.kicker": "Ingeniería clínica · Implementado en 2024",
   "proj.p2.title": "Alertas de mantenimiento y calibración",
-  "proj.p2.text": "Una herramienta en Google Sheets y Apps Script que sigue las fechas de mantenimiento preventivo y calibración y envía recordatorios agrupados por correo en cuatro etapas, del primer aviso al urgente. En una prueba piloto de cuatro días con 160 equipos simulados envió 12 de 12 correos esperados, sin duplicados.",
+  "proj.p2.text": "Recordatorios en Google Sheets y Apps Script para vencimientos regulatorios de equipos. Una primera versión funcionó en 2024 en una red de salud con sedes en todo el país, para la recalificación de autoclaves y el control de calidad de rayos X, con 15 de 15 y 7 de 7 avisos enviados a tiempo. Después la convertí en esta herramienta abierta para mantenimiento y calibración, validada con 160 equipos simulados.",
   "proj.p2.alt": "Correo automático de recordatorio con los equipos biomédicos pendientes de mantenimiento (datos simulados)",
 
   "contact.title": "Conectemos.",
