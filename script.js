@@ -41,9 +41,9 @@ const ES = {
   "proj.p2.text": "Recordatorios en Google Sheets y Apps Script para vencimientos regulatorios de equipos. Una primera versión funcionó en 2024 en una red de salud con sedes en todo el país, para la recalificación de autoclaves y el control de calidad de rayos X, con 15 de 15 y 7 de 7 avisos enviados a tiempo. Después la convertí en esta herramienta abierta para mantenimiento y calibración, validada con 160 equipos simulados.",
   "proj.p2.alt": "Correo automático de recordatorio con los equipos biomédicos pendientes de mantenimiento (datos simulados)",
   "proj.p3.kicker": "Asuntos regulatorios · Publicado",
-  "proj.p3.title": "Asistente de trámites INVIMA",
-  "proj.p3.text": "Una herramienta web para preparar registros sanitarios y modificaciones de dispositivos médicos ante el INVIMA. Eliges el trámite y obtienes los requisitos oficiales con su numeral, una lista de chequeo del dossier con alertas basadas en requerimientos reales del INVIMA y los datos del formulario revisados y listos para pegar.",
-  "proj.p3.alt": "Asistente de trámites INVIMA mostrando la lista de chequeo de una importación riesgo IIb/III, con el numeral oficial y una objeción real del INVIMA",
+  "proj.p3.title": "Registra",
+  "proj.p3.text": "Una app web bilingüe para armar expedientes de dispositivos médicos ante el INVIMA. Eliges el trámite y ves solo los requisitos que aplican, con las cartas y aclaraciones que el INVIMA acepta en la práctica. Arrastras cada archivo a su requisito y descargas un ZIP con carpetas numeradas e índice en PDF. Los archivos nunca salen del navegador.",
+  "proj.p3.alt": "Registra organizando un expediente Clase IIa: archivos ubicados en cada requisito y barra de avance de los documentos obligatorios",
 
   "contact.title": "Conectemos.",
   "contact.email": "Correo",
